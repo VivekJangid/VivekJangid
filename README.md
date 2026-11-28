@@ -14,8 +14,8 @@
 
 ---
 
-- 🔭 &nbsp;Currently building **[tracepaper](https://github.com/VivekJangid/tracepaper)** — invoice auditing that shows its sources
-- 🧩 &nbsp;At Sense I work on a React + TypeScript app server-rendered from Express — the analytics side: a builder where users assemble their own dashboards and reports, plus the charting, filtering, scheduling and drill-down underneath
+- 🔭 &nbsp;Currently building **analytics at Sense** — a builder where users assemble their own dashboards and reports, plus the charting, filtering, scheduling and drill-down underneath it
+- 🧩 &nbsp;Day to day that's a **React + TypeScript** app server-rendered out of **Express**, bundled with Rspack
 - 💬 &nbsp;Ask me about **React**, **SSR**, **Redux at scale**, or why a chart is slow
 - 📫 &nbsp;Reach me at **vivekjangid608@gmail.com**
 
@@ -35,15 +35,6 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🧾 [tracepaper](https://github.com/VivekJangid/tracepaper)
-
-Reads invoices, checks their arithmetic, and shows you the sentence behind every number it extracted — because a model will cheerfully invent a total that was never on the page.
-
-`Next.js` `TypeScript` `Drizzle` `PGlite` `Vitest`
-
-</td>
-<td width="50%" valign="top">
-
 ### 🌐 [socialapp](https://github.com/VivekJangid/socialapp)
 
 Full-stack social network. Express + MongoDB API with a React/Redux client, JWT auth, and profiles where experience and education are subdocuments.
@@ -51,8 +42,6 @@ Full-stack social network. Express + MongoDB API with a React/Redux client, JWT 
 `Node` `Express` `MongoDB` `React` `Redux`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎟 [djevents](https://github.com/VivekJangid/djevents)
@@ -62,6 +51,8 @@ Event listing and management — SSR pages, protected routes, image upload and p
 `Next.js` `React` `Strapi`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 💬 [comment-assignment](https://github.com/VivekJangid/comment-assignment)
@@ -69,6 +60,15 @@ Event listing and management — SSR pages, protected routes, image upload and p
 Nested comment threads — recursive rendering, reply and collapse state, local persistence.
 
 `React` `JavaScript`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 [discord-clone](https://github.com/VivekJangid/discord-clone)
+
+Realtime channel messaging with React, Redux and Firebase — Google auth, live message sync.
+
+`React` `Redux` `Firebase`
 
 </td>
 </tr>
