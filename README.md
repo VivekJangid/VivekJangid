@@ -29,6 +29,18 @@
 
 <br>
 
+## 🐛 &nbsp;The part that's actually the job
+
+> A KPI tile rendered at half height in Safari and nowhere else.
+>
+> The cause was a `max-height` with no `height` — that leaves the flex
+> container's main size indefinite, so a percentage `flex-basis` resolves
+> differently in WebKit than it does in Blink. A day to find, one line to fix.
+>
+> Most of the work that matters looks like that. The feature was "done" weeks earlier.
+
+<br>
+
 ## 📊 &nbsp;GitHub
 
 <p align="center">
