@@ -18,7 +18,7 @@
 
 - 🔭 &nbsp;Currently building **analytics at Sense** — a builder where users assemble their own dashboards and reports, with Highcharts multi-level drilldowns, and a **Next.js BFF** orchestrating 4 distributed services
 - ⚡ &nbsp;Improved **LCP by 30%** with route-based code splitting, lazy-loaded chart libraries, and performance budgets enforced in CI
-- 💬 &nbsp;Ask me about **React**, **component architecture and design systems**, **Redux at scale**, or modelling messy async flows as **state machines**
+- 💬 &nbsp;Ask me about **React**, **component architecture and design systems**, or **Redux at scale**
 - 📫 &nbsp;Reach me at **vivekjangid608@gmail.com**
 
 <br>
