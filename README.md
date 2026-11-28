@@ -29,65 +29,6 @@
 
 <br>
 
-## 📌 &nbsp;Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 [socialapp](https://github.com/VivekJangid/socialapp)
-
-Full-stack social network. Express + MongoDB API with a React/Redux client, JWT auth, and profiles where experience and education are subdocuments.
-
-`Node` `Express` `MongoDB` `React` `Redux`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎟 [djevents](https://github.com/VivekJangid/djevents)
-
-Event listing and management — SSR pages, protected routes, image upload and pagination.
-
-`Next.js` `React` `Strapi`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💬 [comment-assignment](https://github.com/VivekJangid/comment-assignment)
-
-Nested comment threads — recursive rendering, reply and collapse state, local persistence.
-
-`React` `JavaScript`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎨 [discord-clone](https://github.com/VivekJangid/discord-clone)
-
-Realtime channel messaging with React, Redux and Firebase — Google auth, live message sync.
-
-`React` `Redux` `Firebase`
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## 🐛 &nbsp;The part that's actually the job
-
-> A KPI tile rendered at half height in Safari and nowhere else.
->
-> The cause was a `max-height` with no `height` — that leaves the flex
-> container's main size indefinite, so a percentage `flex-basis` resolves
-> differently in WebKit than it does in Blink. A day to find, one line to fix.
->
-> Most of the work that matters looks like that. The feature was "done" weeks earlier.
-
-<br>
-
 ## 📊 &nbsp;GitHub
 
 <p align="center">
