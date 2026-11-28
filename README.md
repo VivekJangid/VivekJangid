@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Senior Frontend Engineer at <a href="https://www.sensehq.com">Sense</a></b> &nbsp;·&nbsp; Bengaluru, India<br>
-  5.5+ years building production web apps across BFSI, SaaS and e-commerce.
+  6.5+ years building production web apps across BFSI, SaaS and e-commerce.
 </p>
 
 <p align="center">
