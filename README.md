@@ -1,50 +1,37 @@
 # Vivek Jangid
 
-Frontend engineer at [Sense](https://www.sensehq.com), working on a React +
-TypeScript application that server-renders out of Express. Most of my time goes
-to the analytics side of it: a builder where users assemble their own
-dashboards and reports, and the charting, filtering, scheduling and drill-down
-that has to hold up underneath.
+I build interfaces for numbers people have to act on — which mostly means caring
+about the half of the job that starts *after* the number renders correctly.
 
-The problems I find interesting there are rarely the feature itself. They're
-the ones that only show up once it ships — a KPI tile that collapses in Safari
-but not Chrome because a `max-height` without a `height` leaves a flex
-container indefinite; a preview that fires its request before the required
-filter defaults have landed and 400s silently; chart axis labels clipped
-because a design-system container hard-codes a min-width that a narrow tile
-can't honour. Shipping is the easy half.
+At **[Sense](https://www.sensehq.com)** that's a React + TypeScript app
+server-rendered out of Express. I work on the analytics side: a builder where
+users assemble their own dashboards and reports, plus the charting, filtering,
+scheduling and drill-down underneath it.
 
-## Tracepaper
+### Projects
 
-**[tracepaper](https://github.com/VivekJangid/tracepaper)** — an
-accounts-payable reviewer that reads invoices, checks their arithmetic, and
-shows you the sentence behind every number it extracted.
+| | |
+| --- | --- |
+| **[tracepaper](https://github.com/VivekJangid/tracepaper)** | Reads invoices, checks their arithmetic, and shows you the sentence behind every number it extracted — because a model will cheerfully invent a total that was never on the page.<br>`Next.js` `TypeScript` `Drizzle` `PGlite` `Vitest` |
+| **[socialapp](https://github.com/VivekJangid/socialapp)** | Full-stack social network. Express + MongoDB API, React/Redux client, JWT auth, profiles with experience and education as subdocuments.<br>`Node` `Express` `MongoDB` `React` `Redux` |
+| **[djevents](https://github.com/VivekJangid/djevents)** | Event listing and management — SSR pages, protected routes, image upload, pagination.<br>`Next.js` `React` `Strapi` |
+| **[comment-assignment](https://github.com/VivekJangid/comment-assignment)** | Nested comment threads — recursive rendering, reply and collapse state, local persistence.<br>`React` |
 
-Any current model will read an invoice and hand back tidy JSON. It will also
-cheerfully fill in a plausible number that was never on the page, and a
-reviewer looking at `Total: £4,270.00` can't tell that apart from a correct one
-without opening the PDF. So Tracepaper adds two deterministic checks on top of
-the model call — the invoice against itself (lines, subtotal, tax, total), and
-the model against the document (every field carries a verbatim quote that has
-to be findable in the source text, or the field is flagged as possibly
-invented).
+### The part that's actually the job
 
-The part worth reading the code for is `src/lib/audit/`, and the decision it
-lives or dies on is rounding tolerance: demand exact equality and you flag a
-large share of honest invoices until people stop reading the warnings; allow a
-flat penny of slack and you miss real errors on a long invoice. The tolerance
-scales with how many rounded inputs fed each check, and every finding reports
-the slack it allowed.
+A KPI tile rendered at half height in Safari and nowhere else. The cause was a
+`max-height` with no `height`: that leaves the flex container's main size
+indefinite, so a percentage `flex-basis` resolves differently in WebKit than it
+does in Blink. A day to find, one line to fix.
 
-Next.js, TypeScript, Drizzle, embedded Postgres via PGlite, Vitest. It runs
-with `npm install && npm run dev` — no Docker, no API key, no `.env`, and
-thirteen seeded invoices so every screen is populated on first load.
+Most of the work that matters looks like that. The feature was "done" weeks
+earlier.
 
-## Working with
+### Stack
 
-TypeScript · React · Redux · Node · Express (SSR) · Rspack · Highcharts ·
-CSS Modules · Jest / Vitest · Postgres
+`TypeScript` · `React` · `Redux` · `Next.js` · `Node` · `Express` · `Postgres`
+· `MongoDB` · `Rspack` · `Highcharts` · `Jest` / `Vitest`
 
-## Elsewhere
+---
 
-[vivekjangid608@gmail.com](mailto:vivekjangid608@gmail.com)
+<a href="mailto:vivekjangid608@gmail.com">vivekjangid608@gmail.com</a>
