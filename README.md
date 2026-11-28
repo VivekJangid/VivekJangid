@@ -19,7 +19,7 @@
 - 🔭 &nbsp;Currently building **analytics at Sense** — a builder where users assemble their own dashboards and reports, with Highcharts multi-level drilldowns, and a **Next.js BFF** orchestrating 4 distributed services
 - ⚡ &nbsp;Improved **LCP by 30%** with route-based code splitting, lazy-loaded chart libraries, and performance budgets enforced in CI
 - 🧩 &nbsp;Into making illegal states unrepresentable — **XState** for multi-step async flows, **Zod** at I/O boundaries to catch backend contract drift before it reaches the UI
-- 💬 &nbsp;Ask me about **React**, **SSR**, **Redux at scale**, state machines, or why a chart is slow
+- 💬 &nbsp;Ask me about **React**, **component architecture and design systems**, **Redux at scale**, or modelling messy async flows as **state machines**
 - 📫 &nbsp;Reach me at **vivekjangid608@gmail.com**
 
 <br>
