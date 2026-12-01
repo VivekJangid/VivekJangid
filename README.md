@@ -23,6 +23,37 @@
 
 <br>
 
+## 📌 &nbsp;Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📉 [perf-ledger](https://github.com/VivekJangid/perf-ledger)
+
+A deliberately slow React dashboard made **76% faster** in four measured steps — LCP 11.1s → 2.7s, blocking time 2845ms → 0ms.
+
+Every number in the README is produced by a script in the repo, including the step that turned out to do nothing.
+
+`React` `TypeScript` `Vite` `Lighthouse CI`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 [tokenkit](https://github.com/VivekJangid/tokenkit)
+
+Design tokens with a type-safe accessor and a WCAG contrast check that fails the build — **per theme**, which is where the bug actually is.
+
+The same grey passes AA on white at 4.63:1 and fails on a dark card at 3.58:1.
+
+`TypeScript` `Design Systems` `a11y` `Vitest`
+
+</td>
+</tr>
+</table>
+
+<br>
+
 ## 🛠 &nbsp;Stack
 
 <p align="center">
